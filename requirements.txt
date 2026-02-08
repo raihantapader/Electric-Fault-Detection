@@ -1,0 +1,28 @@
+# Deep Learning & Transformers
+torch
+transformers
+accelerate
+datasets
+
+# Data Processing
+pandas
+numpy
+
+# Machine Learning
+scikit-learn
+
+# Visualization
+matplotlib
+seaborn
+
+# Database
+pymongo
+dnspython
+
+# Jupyter
+jupyter
+ipykernel
+
+# Utilities
+tqdm
+python-dotenv
